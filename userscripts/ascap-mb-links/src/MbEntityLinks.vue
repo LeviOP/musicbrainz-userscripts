@@ -56,7 +56,7 @@
         width: 1em;
         height: 1em;
         color: white;
-        vertical-align: center;
+        vertical-align: 0.125em;
         font-size: 0.75em;
     }
 
