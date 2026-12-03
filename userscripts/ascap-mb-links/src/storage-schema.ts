@@ -1,5 +1,5 @@
-const SCHEMA_VERSION = "0";
 const SCHEMA_VERSION_KEY = "__schemaVersion";
+const SCHEMA_VERSION = "0";
 
 const SCHEMA_FROM_TO_UPDATER_MAP: Record<string, Record<string, () => void>> = {
     "none": {

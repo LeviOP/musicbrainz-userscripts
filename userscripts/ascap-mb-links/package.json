@@ -27,6 +27,6 @@
         "vue": "^2.7.16"
     },
     "dependencies": {
-        "userscript-webpack-patcher": "^0.0.2"
+        "userscript-webpack-patcher": "^0.1.1"
     }
 }

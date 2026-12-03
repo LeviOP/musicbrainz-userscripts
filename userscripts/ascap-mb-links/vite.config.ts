@@ -35,6 +35,11 @@ export default defineConfig({
                 connect: ["musicbrainz.org"],
                 downloadURL: process.env.USERSCRIPT_DOWNLOAD_URL,
                 updateURL: process.env.USERSCRIPT_UPDATE_URL,
+                resource: [
+                    ["artist-icon", "https://musicbrainz.org/static/images/entity/artist.svg"],
+                    ["label-icon", "https://musicbrainz.org/static/images/entity/label.svg"],
+                    ["work-icon", "https://musicbrainz.org/static/images/entity/work.svg"],
+                ],
             },
             server: {
                 file: true,

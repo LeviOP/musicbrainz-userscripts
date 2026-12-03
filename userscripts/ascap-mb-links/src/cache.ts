@@ -5,17 +5,17 @@ interface CacheEntry<T> {
     ts: number;
 }
 
-export function cacheGet<T>(key: string): T | undefined {
+export function cacheGet<T>(key: string): [T | undefined, number] {
     const raw = GM_getValue(key) as string | undefined;
-    if (raw === undefined) return undefined;
+    if (raw === undefined) return [undefined, 0];
 
     const entry: CacheEntry<T> = JSON.parse(raw);
     if (Date.now() - entry.ts > CACHE_TTL_MS) {
         GM_deleteValue(key);
-        return undefined;
+        return [undefined, 0];
     }
 
-    return entry.value;
+    return [entry.value, entry.ts];
 }
 
 export function cacheSet<T>(key: string, value: T): void {

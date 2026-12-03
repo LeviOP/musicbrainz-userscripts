@@ -6,7 +6,7 @@
     "bugs": {
         "url": "https://github.com/LeviOP/musicbrainz-userscripts/issues"
     },
-    "packageManager": "pnpm@11.25.0",
+    "packageManager": "pnpm@12.25.1",
     "devEngines": {
         "runtime": {
             "name": "node",
